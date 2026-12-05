@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+#container {
+    background-color:#2135A6;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 650px;
+    display: flex;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+#tudoforms {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+}
+
+.cabecário {
+    margin-bottom: 25px;
+}
+
+.cabecário h2 {
+    color: #222;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.cabecário span {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.forms form {
+    display: flex;
+    flex-direction: column;
+}
+
+.espaco {
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.terms input {
+    width: auto;
+    margin-top: 3px;
+}
+
+.terms label {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+
+#rodape {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+#rodape button {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#rodape button[type="reset"] {
+    background-color: #eee;
+    color: #333;
+}
+
+#rodape button[type="submit"] {
+    background-color: #673ab7;
+    color: white;
+}
+
+#rodape button:hover {
+    opacity: 0.85;
+}
+#forms.img{
+    background-color: #2135A6;
+    width: 50%;
+    height: 50%;
+}
+#img{
+    width: 500px;
+    min-height: 650px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
