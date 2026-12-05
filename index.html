@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Trilhas</title>
+</head>
+<body>
+    <div id="container">
+        <div id="tudoforms">
+            <div class="cabecário">
+                <h2> Formulário de inscrição </h2>
+                <span> Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas</span>
+
+            </div>
+            <div class=" forms">
+                <form>
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome">
+
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento">
+
+                    <label for="cpf"> CPF </label>
+                    <input type="text" id="cpf"placeholder="000.000.000-00" maxlength="14" >
+                    
+                     <label for="sexo">Sexo</label>
+                    <select id="sexo" name="sexo" required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="outro">Outro</option>
+                        <option value="nao-informar">Prefiro não informar</option>
+                    </select>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="exemplo@email.com" >
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+                </form>
+            </div>
+            <div class="terms">
+                    <input
+                        type="checkbox"
+                        id="declaracao"
+                        name="declaracao"
+                        required
+                    >
+
+                    <label for="declaracao">
+                        Declaro que li e concordo com os termos e condições
+                        de uso, autorizando o tratamento dos meus dados
+                        conforme a política de privacidade.
+                    </label>
+                </div>
+            <div id="rodape">
+                <button type="reset"> Cancelar</button>
+                <button type = "submit"> Enviar cadastro</button>
+            </div>
+
+        </div>
+        <div id="forms.img">
+            <div id="img"></div>
+            <div id="rodape.img"></div>
+        </div>
+    </div>
+</body>
+</html>
